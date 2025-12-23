@@ -1,24 +1,22 @@
-import { Link } from "react-router-dom";
-import "./Navbar.css"; // optional, create later
 
-function Navbar() {
-  return (
-    <nav className="navbar">
-      <div className="logo">SoftChord</div>
+#include <stdio.h>
 
-      <ul className="nav-links">
-        <li><Link to="/">Home</Link></li>
-        <li><Link to="/about">About Us</Link></li>
-        <li><Link to="/services">Services</Link></li>
-        <li><Link to="/works">Our Works</Link></li>
-      </ul>
+int main()
+{
+    int marks;
 
-      <div className="auth-buttons">
-        <Link to="/login" className="login-btn">Login</Link>
-        <Link to="/signup" className="signup-btn">Sign Up</Link>
-      </div>
-    </nav>
-  );
+    printf("Enter marks : ");
+    scanf("%d", &marks);
+
+    if(marks>40)
+    {
+        printf("Passed");
+    }
+    else if(marks<40)
+    {
+
+        printf(" Failed, cos2 ");
+    }
+
+    return 0;
 }
-
-export default Navbar;
